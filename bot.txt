@@ -1,0 +1,19 @@
+GoodSpotBot
+
+GoodSpotBot is the crawler of GoodSpot, a travel app that recommends places worth a visit.
+It identifies itself with the user agent: GoodSpotBot/1.0 (+https://goodspot.app/bot.txt)
+
+What it does
+- It reads articles of a small, hand-picked list of travel and city sites, to learn which places they
+  recommend.
+- It keeps only facts and short quotes as citations. It never republishes your articles.
+- It reads only freely accessible pages: no paywalls, no logins.
+- It is slow on purpose: at most one request every few seconds per site.
+
+How to opt out
+- robots.txt: GoodSpotBot honours robots.txt. To block it:
+      User-agent: GoodSpotBot
+      Disallow: /
+- TDMRep: it honours text and data mining reservations (/.well-known/tdmrep.json, the
+  tdm-reservation header or meta tag). A site that reserves mining is not read.
+- Or write to us and we remove your site: contact@goodspot.app
