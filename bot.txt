@@ -8,12 +8,13 @@ What it does
   recommend.
 - It keeps only facts and short quotes as citations. It never republishes your articles.
 - It reads only freely accessible pages: no paywalls, no logins.
+- It never trains AI models on what it reads.
 - It is slow on purpose: at most one request every few seconds per site.
 
 How to opt out
-- robots.txt: GoodSpotBot honours robots.txt. To block it:
+- robots.txt: GoodSpotBot honors robots.txt. To block it:
       User-agent: GoodSpotBot
       Disallow: /
-- TDMRep: it honours text and data mining reservations (/.well-known/tdmrep.json, the
+- TDMRep: it honors text and data mining reservations (/.well-known/tdmrep.json, the
   tdm-reservation header or meta tag). A site that reserves mining is not read.
 - Or write to us and we remove your site: contact@goodspot.app
