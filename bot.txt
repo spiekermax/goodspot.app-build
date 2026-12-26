@@ -4,11 +4,11 @@ GoodSpotBot is the crawler of GoodSpot, a travel app that recommends places wort
 It identifies itself with the user agent: GoodSpotBot/1.0 (+https://goodspot.app/bot.txt)
 
 What it does
-- It reads articles of a small, hand-picked list of travel and city sites, to learn which places they
-  recommend.
-- It keeps only facts and short quotes as citations. It never republishes your articles.
+- It reads public web pages, such as travel sites and the official websites of places, to find and check
+  facts for visitors, e.g. opening hours.
+- It does not republish your articles.
 - It reads only freely accessible pages: no paywalls, no logins.
-- It never trains AI models on what it reads.
+- We do not train AI models on what it reads.
 - It is slow on purpose: at most one request every few seconds per site.
 
 How to opt out
